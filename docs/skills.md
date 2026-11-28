@@ -32,7 +32,7 @@ Both React guides come from Vercel. For React's own API definitions, use the [Re
 
 ### Checking a running Next.js application
 
-Use [next-dev-loop](https://github.com/vercel/next.js/blob/v16.4.3/skills/next-dev-loop/SKILL.md) for runtime inspection when its prerequisites fit the project. The linked version matches the starter's Next.js `16.4.3` baseline. It requires Next.js 16.3 or later, Turbopack, a running application, and `agent-browser` 0.31.1 or later. After upgrading Next.js, reassess the corresponding workflow version.
+Use [next-dev-loop](https://github.com/vercel/next.js/blob/v16.4.6/skills/next-dev-loop/SKILL.md) for runtime inspection when its prerequisites fit the project. The linked version matches the starter's Next.js `16.4.6` baseline. It requires Next.js 16.3 or later, Turbopack, a running application, and `agent-browser` 0.31.1 or later. After upgrading Next.js, reassess the corresponding workflow version.
 
 This skill is useful for application behavior and unnecessary for documentation-only edits. Check that the browser tooling is available and its use is authorized. If it is missing, use another suitable, authorized runtime tool or report the verification gap. A skill's setup instructions do not authorize installing a tool, upgrading the framework, or exposing a preview.
 
