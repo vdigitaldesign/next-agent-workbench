@@ -153,7 +153,7 @@ For additional task guidance, start with a small selection:
 | [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/SKILL.md)  | GoogleChrome guidance for choosing native HTML, CSS and browser APIs, with browser compatibility and fallbacks.          |
 | [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md) | Vercel's guidance for React/Next.js data fetching and performance work.                                                  |
 | [vercel-composition-patterns](https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md) | When designing reusable component APIs or refactoring components with too many configuration props.                      |
-| [next-dev-loop](https://github.com/vercel/next.js/blob/v16.4.3/skills/next-dev-loop/SKILL.md)                             | An official Next.js workflow for inspecting a running application, when its browser-tooling prerequisites are available. |
+| [next-dev-loop](https://github.com/vercel/next.js/blob/v16.4.6/skills/next-dev-loop/SKILL.md)                             | An official Next.js workflow for inspecting a running application, when its browser-tooling prerequisites are available. |
 
 These are optional recommendations, not installed capabilities. The [selection guide](docs/skills.md) also covers Vercel UI review, Microsoft Playwright browser tooling, and Motion animation guidance, with prerequisites, overlap, installation choices, and fallbacks.
 

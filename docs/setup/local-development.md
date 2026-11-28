@@ -4,7 +4,7 @@ This guide explains the runtime requirements, local setup, and configuration of 
 
 ## Requirements
 
-Use npm and an actively supported [Node.js LTS release](https://nodejs.org/en/about/previous-releases) that satisfies the installed Next.js requirement. Next.js `16.4.3` declares Node.js `>=20.9.0`; this is the framework's minimum, not a recommendation to install an end-of-life Node release or a tested Workbench version matrix.
+Use npm and an actively supported [Node.js LTS release](https://nodejs.org/en/about/previous-releases) that satisfies the installed Next.js requirement. Next.js `16.4.6` declares Node.js `>=20.9.0`; this is the framework's minimum, not a recommendation to install an end-of-life Node release or a tested Workbench version matrix.
 
 The repository uses `package-lock.json` with lockfile version 3. It does not pin Node.js or npm through `engines`, `packageManager`, `.nvmrc`, or `.node-version`. Check the versions selected by your shell or IDE with:
 
