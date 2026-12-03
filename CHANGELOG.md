@@ -6,6 +6,7 @@ Release contents and adoption notes for Next Agent Workbench. Versioning follows
 
 ### Changed
 
+- Update Next.js and `eslint-config-next` from `16.4.6` to [`16.5.0`](https://github.com/vercel/next.js/releases/tag/v16.5.0).
 - Update React and React DOM from `19.3.0` to `19.3.1`, and `eslint-config-next` from `16.4.3` to `16.4.6`.
 
 ### Security
