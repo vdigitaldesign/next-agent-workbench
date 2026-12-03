@@ -10,6 +10,7 @@ Release contents and adoption notes for Next Agent Workbench. Versioning follows
 
 ### Security
 
+- Update the locked `cross-spawn` dependency from `7.0.6` to `7.1.2` to fix [Windows batch-command injection](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) and the related argument-escaping issue. This is a transitive ESLint development dependency; no direct dependency or override is added.
 - Update Next.js from `16.4.3` to `16.4.6`, including the [security fixes in `16.4.5`](https://github.com/vercel/next.js/releases/tag/v16.4.5). No application or configuration migration is required for this scaffold.
 
 Known limitation: the existing ESLint development dependency tree still reports [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249) through `minimatch`. That dependency tree is unchanged by this update; remediation belongs in a separate tooling update.
